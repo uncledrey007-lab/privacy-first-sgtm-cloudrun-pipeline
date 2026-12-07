@@ -1,4 +1,10 @@
 # From Anonymous Clicks to Confirmed Revenue: The Full-Stack Pipeline Blueprint
+sed -i '' '2i\
+[![Terraform CI Validation](https://github.com)](https://github.com)\
+' README.md
+git add README.md
+git commit -m "docs: add live Terraform CI validation badge"
+git push
 
 A 100% first-party, serverless telemetry and offline conversion pipeline built on Google Cloud Platform (GCP). Designed to eliminate third-party cookie data loss, enforce strict GDPR PII redaction at the edge, and feed verified offline CRM revenue back into ad bidding engines.
 
